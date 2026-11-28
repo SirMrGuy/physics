@@ -1,0 +1,71 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Unnamed Physics Notes"
+  author: Steven Liu
+  date: 11/27/2026
+  chapters:
+    - index.qmd
+  appendices:
+    - part: "Examples"
+      chapters:
+      - src/examples/formatting.qmd
+      - src/examples/quadratic.qmd
+    - references.qmd
+  
+
+bibliography: references.bib
+nocite: "@*"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+
+custom-callout:
+  definition: # The name shadowing here is ok because these are always used with #nte tags
+    title: ""
+    icon-symbol: fa-pencil
+    color: green
+  theorem:
+    title: ""
+    icon-symbol: fa-book
+    color: dodgerblue
+  pf:
+    title: ""
+    icon-symbol: fa-gear
+    color: dodgerblue
+    collapse: true
+  law:
+    title: ""
+    icon-symbol: fa-vial
+    color: royalblue
+  remark:
+    title: ""
+    icon-symbol: fa-circle-exclamation
+    color: chocolate
+  question:
+    title: ""
+    icon-symbol: fa-circle-question
+    color: purple
+  example:
+    title: ""
+    icon-symbol: fa-hand-point-up
+    color: purple
+  answer:
+    title: ""
+    icon-symbol: fa-lightbulb
+    color: purple
+    collapse: true
+  soln:
+    title: ""
+    icon-symbol: fa-gear
+    color: purple
+    collapse: true
+
+filters:
+- custom-callout
+- quarto
+- clean_callout_tags.py

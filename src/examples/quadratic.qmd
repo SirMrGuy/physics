@@ -1,0 +1,68 @@
+# Quadratic Equations {#sec-quadratics}
+
+```{=html}
+<div class="epigraph-wrapper clearfix">
+  <figure class="text-end w-50 float-end">
+    <blockquote class="blockquote">
+      <p>I am a great fan of science, but I cannot do a quadratic equation.</p>
+    </blockquote>
+    <hr>
+    <figcaption>
+      <p>Terry Pratchett</p>
+    </figcaption>
+  </figure>
+</div>
+```
+
+This is a sample page to show off what the formatting looks like with some real, if very simple, math.
+
+## Quadratics
+
+Besides lines, quadratics are the simplest polynomials. They are also the most complicated polynomials you could reasonably ask someone to solve by hand in general, since the solutions for cubics and quartics are absurd.[^quintic]
+
+::: {#nte-quadratic-def .definition}
+A **quadratic** is a polynomial of the form
+$$ax^2+bx+c$$
+for complex numbers $a,b,c$.
+:::
+
+Typically, we solve for the roots of the quadratic; that is, the values of $x$ for which the quadratic is equal to zero.
+
+:::: {#nte-quadratic-formula .theorem}
+# Quadratic formula
+$ax^2+bx+c=0$ if and only if
+$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
+
+::: {.pf}
+Divide both sides by $a$ to get
+$$x^2+\frac{b}{a}x+\frac{c}{a}=0$$
+Completing the square then yields
+$$\begin{aligned}
+\left(x+\frac{b}{2a}\right)^2-\frac{b^2}{4a^2}+\frac{c}{a} & = 0 \\
+\Rightarrow \left(x+\frac{b}{2a}\right)^2 & = \frac{b^2-4ac}{4a^2} \\
+\Rightarrow x+\frac{b}{2a} & = \pm\frac{\sqrt{b^2-4ac}}{2a} \\
+\Rightarrow x & = \frac{-b\pm\sqrt{b^2-4ac}}{2a}
+\end{aligned}$$
+:::
+
+::::
+
+## Exercises
+
+:::: {#exr-discriminant}
+# Discriminant
+Suppose $a,b,c$ are all real numbers. Under what conditions is there at least one real number $x$ such that $ax^2+bx+c=0$?
+
+::: {.answer}
+$b^2-4ac\geq0$.
+:::
+
+::: {.soln}
+In order for $x$ to be real, we must have that $\sqrt{b^2-4ac}$ is real from the quadratic formula. The square root of any negative number is imaginary, while the square root of any nonnegative number is real. Therefore we require that $b^2-4ac\geq0$.
+
+The quantity $\Delta=b^2-4ac$ is called the **discriminant**: its value, and in particular its relation to zero, helps us *discriminate* between quadratics with different properties. This concept of a discriminant generalizes beyond quadratics; higher-degree and multivariate polynomials also have discriminants, as do certain differential equations.
+:::
+
+::::
+
+[^quintic]: Polynomials with degree five or more are not exactly solvable *in general* thanks to the Abel-Ruffini theorem.

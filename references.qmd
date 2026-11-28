@@ -1,0 +1,6 @@
+# References {.unnumbered}
+
+This is just the default reference page that comes with the Quarto tutorial.
+
+::: {#refs}
+:::

@@ -1,0 +1,137 @@
+# Formatting Samples {#sec-formatting}
+
+```{=html}
+<div class="epigraph-wrapper clearfix">
+  <figure class="text-end w-50 float-end">
+    <blockquote class="blockquote">
+      <p>Keep putting it in the boxes. Then, keep it in the boxes. Don’t steal. This isn’t hard. Stop saying it is.</p>
+    </blockquote>
+    <hr>
+    <figcaption>
+      <p>SCP-4839</p>
+      <p>SCP Foundation</p>
+    </figcaption>
+  </figure>
+</div>
+```
+
+This page will be removed when there is sufficient content that I no longer need it as a reference.[^lede]
+
+## Callout Boxes
+
+::: {#nte-unnamed-definition-ex .definition}
+Unnamed law example.
+:::
+
+::: {#nte-named-definition-ex .definition}
+## Named Definition Example
+Definition text.
+:::
+
+Crossrefs look like @nte-unnamed-definition-ex @nte-named-definition-ex.
+
+:::: {#nte-unnamed-theorem-ex .theorem}
+Unnamed theorem example.
+
+::: {.pf}
+Proof.
+:::
+
+::::
+
+::: {#nte-named-theorem-ex .theorem}
+## Named Theorem Example
+Theorem text.
+
+::: {.pf}
+Proof.
+:::
+
+:::
+
+::: {#nte-unnamed-law-ex .law}
+Unnamed law example.
+:::
+
+::: {#nte-named-law-ex .law}
+## Named Law Example
+Law text.
+:::
+
+::: {#nte-unnamed-remark-ex .remark}
+Unnamed remark example.
+:::
+
+::: {#nte-named-remark-ex .remark}
+## Named Remark Example
+Remark text.
+:::
+
+::: {#nte-unnamed-question-ex .question}
+Unnamed question example.
+:::
+
+::: {#nte-named-question-ex .question}
+## Named Question Example
+Question text.
+:::
+
+:::: {#nte-unnamed-example-ex .example}
+Unnamed example.
+
+::: {.answer}
+The answer.
+:::
+
+::: {.soln}
+The solution.
+:::
+
+::::
+
+::: {#nte-named-example-ex .example}
+## Named Example
+Example text.
+
+::: {.answer}
+The answer.
+:::
+
+::: {.soln}
+The solution.
+:::
+
+:::
+
+## Exercises
+
+:::: {#exr-unnamed-ex}
+Unnamed exercise example.
+
+::: {.answer}
+The answer.
+:::
+
+::: {.soln}
+The solution.
+:::
+
+::::
+
+:::: {#exr-named-ex}
+# Named exercise example
+Exercise text.
+
+::: {.answer}
+The answer.
+:::
+
+::: {.soln}
+The solution.
+:::
+
+::::
+
+Crossref to the exercises @exr-unnamed-ex @exr-named-ex.
+
+[^lede]: Footnotes look like this.

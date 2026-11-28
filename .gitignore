@@ -1,0 +1,4 @@
+/.venv/
+/_extensions/
+/.quarto/
+**/*.quarto_ipynb

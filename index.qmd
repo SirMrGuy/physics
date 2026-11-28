@@ -1,0 +1,3 @@
+# Front Page {.unnumbered}
+
+Real content to come, awaiting conversion from $\LaTeX$. In the meantime, the appendix has some placeholders, namely @sec-formatting and @sec-quadratics

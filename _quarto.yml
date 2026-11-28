@@ -55,12 +55,12 @@ custom-callout:
     icon-symbol: fa-hand-point-up
     color: purple
   answer:
-    title: ""
+    title: " "
     icon-symbol: fa-lightbulb
     color: purple
     collapse: true
   soln:
-    title: ""
+    title: " "
     icon-symbol: fa-gear
     color: purple
     collapse: true

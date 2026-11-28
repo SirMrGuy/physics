@@ -123,10 +123,12 @@ The solution.
 Exercise text.
 
 ::: {.answer}
+# \ (Titled answer) <!-- Title formatting is not rigidly defined for answers/solutions -->
 The answer.
 :::
 
 ::: {.soln}
+# \ (Titled solution)
 The solution.
 :::
 

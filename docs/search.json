@@ -38,7 +38,7 @@
     "href": "src/examples/formatting.html#exercises",
     "title": "Appendix A — Formatting Samples",
     "section": "A.2 Exercises",
-    "text": "A.2 Exercises\n\nExercise A.1 Unnamed exercise example.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.\n\n\n\n\n\nExercise A.2 (Named exercise example) Exercise text.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.\n\n\n\n\nCrossref to the exercises A.1 A.2.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "text": "A.2 Exercises\n\nExercise A.1 Unnamed exercise example.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.\n\n\n\n\n\nExercise A.2 (Named exercise example) Exercise text.\n\n\n\n\n\n\nAnswer (Titled answer) \n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution (Titled solution)\n\n\n\n\n\nThe solution.\n\n\n\n\nCrossref to the exercises A.1 A.2.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
     "crumbs": [
       "Appendices",
       "Examples",

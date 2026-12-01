@@ -1,0 +1,49 @@
+# Changelog {.unnumbered}
+
+## What's Next?
+
+0.2.0 and 0.3.0 will cover more advanced classical mechanics --- in some combination the theory of oscillations, analytical mechanics, rigid body motion, and celestial mechanics. This (very) roughly corresponds to MIT's [8.03](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/) and [8.09](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/), though some topics are cut and others added in.
+
+The ultimate goal pre-1.0 is to cover the core of undergraduate physics, namely classical mechanics (including analytical mechanics), classical electrodynamics, special relativity, quantum mechanics, statistical mechanics, and thermodynamics, in roughly that order. I expect this to take about eight to ten minor versions or so, depending on how things get divided up.
+
+After that, it's anyone's guess. I have a general sense of what chapters I want to include (and some that I'm really excited for), but of course that is subject to change. In general, I plan on incrementing the minor version for every new part or batch of new parts; I wouldn't expect a 2.x unless something major changes about the format of these notes.
+
+## Recent Changelogs
+
+### 0.1.0 (12-xx-2026)
+
+#### Content
+- Preface and introduction content.
+- Full introductory classical mechanics content.
+- Draft math chapters for algebra/geometry and single-variable calculus. These may be changed to include substantially more content in the future.
+
+#### Changes
+- New changelog page, with a new callout for changelogs.
+- A new hybrid Python and Asymptote workflow for diagrams.
+- Light reorganization of files into the `src` directory.
+
+#### Bugfixes
+- Corrected some buggy behavior in `clean_callout_tags.py` that was overzealously clearing out links.
+
+## Past Changelogs
+
+:::: {.changelog}
+### 0.0.x
+
+v0.0.x is focused on initial setup of the book and filling out a proof of concept to confirm that it is ready for content to be migrated. The main omission is diagrams, which I'll come up with a workflow for in 0.1.0.
+
+::: {.changelog}
+### 0.0.0 (11-28-2026)
+
+#### Content
+- A placeholder main page and two placeholder appendix chapters to show off the formatting, to be deleted in 0.1.0. 
+
+#### Changes
+- Initial setup of Quarto, including the `custom-callouts` extension.
+- A Pandoc filter `clean_callout_tags.py` to hack in some tags for the custom callouts.
+- An array of new callout environments --- check `_quarto.yml`.
+- Basic README and LICENSE information.
+
+:::
+<br>
+::::

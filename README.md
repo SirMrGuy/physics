@@ -8,4 +8,4 @@ If, for whatever reason, you want to render the files yourself, you will need to
 
 ## License
 
-Text is licensed under [CC-by-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source files are licensed under [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html). See LICENSE-CC-BY-SA-4.0.md and LICENSE-GPL-3.0.md.
+Text and artwork are licensed under [CC-by-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source code is licensed under [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html). See LICENSE-CC-BY-SA-4.0.md and LICENSE-GPL-3.0.md.

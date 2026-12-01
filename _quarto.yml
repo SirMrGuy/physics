@@ -5,24 +5,27 @@ project:
 book:
   title: "Unnamed Physics Notes"
   author: Steven Liu
-  date: 11/27/2026
   chapters:
     - index.qmd
+    - part: src/qmd/classical-mechanics/cm-part.qmd
+      chapters:
+        - src/qmd/classical-mechanics/kinematics.qmd
   appendices:
     - part: "Examples"
       chapters:
-      - src/examples/formatting.qmd
-      - src/examples/quadratic.qmd
-    - references.qmd
+      - src/qmd/formatting.qmd
+      - src/qmd/quadratic.qmd
+    - src/qmd/references.qmd
+    - src/qmd/changelog.qmd
   
 
-bibliography: references.bib
+bibliography: src/references.bib
 nocite: "@*"
 
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css: src/styles.css
 
 custom-callout:
   definition: # The name shadowing here is ok because these are always used with #nte tags
@@ -64,8 +67,13 @@ custom-callout:
     icon-symbol: fa-gear
     color: purple
     collapse: true
+  changelog:
+    title: " "
+    icon-symbol: fa-file
+    color: slategray
+    collapse: true
 
 filters:
-- custom-callout
-- quarto
-- clean_callout_tags.py
+  - custom-callout
+  - quarto
+  - src/clean_callout_tags.py

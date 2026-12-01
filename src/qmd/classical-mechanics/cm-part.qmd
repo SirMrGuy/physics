@@ -1,0 +1,21 @@
+# I. Classical Mechanics
+
+```{=html}
+<div class="epigraph-wrapper clearfix">
+  <figure class="text-end w-50 float-end">
+    <blockquote class="blockquote">
+      <p>Let’s start at the very beginning,</p>
+      <p>A very good place to start</p>
+    </blockquote>
+    <hr>
+    <figcaption>
+      <p>“Do-Re-Mi," from <i>The Sound of Music</i></p>
+      <p>Richard Rodgers and Oscar Hammerstein II</p>
+    </figcaption>
+  </figure>
+</div>
+```
+
+Physics predates Isaac Newton, of course, but it's hard to overstate just how influential he has been on the last three-hundred-plus years of science. It's only fitting, then, that we begin by standing on his shoulders.
+
+Classical mechanics is the physics of objects at "everyday" scales, describing how they move and behave so long as those objects are not moving too fast (the domain of special relativity), not too big (general relativity), and not too small (quantum mechanics). Despite the fact that we have since developed a great number of theories to describe ever more exotic physical phenomena, Newton's theories of motion (so-called Newtonian mechanics) and its language still form the foundations for just about everything since.

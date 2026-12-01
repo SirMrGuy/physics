@@ -10,8 +10,29 @@
     ]
   },
   {
-    "objectID": "src/examples/formatting.html",
-    "href": "src/examples/formatting.html",
+    "objectID": "src/qmd/classical-mechanics/cm-part.html",
+    "href": "src/qmd/classical-mechanics/cm-part.html",
+    "title": "I. Classical Mechanics",
+    "section": "",
+    "text": "Let’s start at the very beginning,\n      A very good place to start\n    \n    \n    \n      “Do-Re-Mi,\" from The Sound of Music\n      Richard Rodgers and Oscar Hammerstein II\n    \n  \n\nPhysics predates Isaac Newton, of course, but it’s hard to overstate just how influential he has been on the last three-hundred-plus years of science. It’s only fitting, then, that we begin by standing on his shoulders.\nClassical mechanics is the physics of objects at “everyday” scales, describing how they move and behave so long as those objects are not moving too fast (the domain of special relativity), not too big (general relativity), and not too small (quantum mechanics). Despite the fact that we have since developed a great number of theories to describe ever more exotic physical phenomena, Newton’s theories of motion (so-called Newtonian mechanics) and its language still form the foundations for just about everything since.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "I. Classical Mechanics"
+    ]
+  },
+  {
+    "objectID": "src/qmd/classical-mechanics/kinematics.html",
+    "href": "src/qmd/classical-mechanics/kinematics.html",
+    "title": "1  Kinematics",
+    "section": "",
+    "text": "More placeholder text\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "I. Classical Mechanics",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Kinematics</span>"
+    ]
+  },
+  {
+    "objectID": "src/qmd/formatting.html",
+    "href": "src/qmd/formatting.html",
     "title": "Appendix A — Formatting Samples",
     "section": "",
     "text": "A.1 Callout Boxes\nThis page will be removed when there is sufficient content that I no longer need it as a reference.1\nCrossrefs look like A.1 A.2.",
@@ -22,8 +43,8 @@
     ]
   },
   {
-    "objectID": "src/examples/formatting.html#callout-boxes",
-    "href": "src/examples/formatting.html#callout-boxes",
+    "objectID": "src/qmd/formatting.html#callout-boxes",
+    "href": "src/qmd/formatting.html#callout-boxes",
     "title": "Appendix A — Formatting Samples",
     "section": "",
     "text": "Definition A.1\n\n\n\nUnnamed law example.\n\n\n\n\n\n\n\n\nDefinition A.2: Named Definition Example\n\n\n\nDefinition text.\n\n\n\n\n\n\n\n\n\nTheorem A.3\n\n\n\nUnnamed theorem example.\n\n\n\n\n\n\nProof\n\n\n\n\n\nProof.\n\n\n\n\n\n\n\n\n\n\n\n\nTheorem A.4: Named Theorem Example\n\n\n\nTheorem text.\n\n\n\n\n\n\nProof\n\n\n\n\n\nProof.\n\n\n\n\n\n\n\n\n\n\n\n\nLaw A.5\n\n\n\nUnnamed law example.\n\n\n\n\n\n\n\n\nLaw A.6: Named Law Example\n\n\n\nLaw text.\n\n\n\n\n\n\n\n\nRemark A.7\n\n\n\nUnnamed remark example.\n\n\n\n\n\n\n\n\nRemark A.8: Named Remark Example\n\n\n\nRemark text.\n\n\n\n\n\n\n\n\nQuestion A.9\n\n\n\nUnnamed question example.\n\n\n\n\n\n\n\n\nQuestion A.10: Named Question Example\n\n\n\nQuestion text.\n\n\n\n\n\n\n\n\nExample A.11\n\n\n\nUnnamed example.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.\n\n\n\n\n\n\n\n\n\n\n\n\nExample A.12: Named Example\n\n\n\nExample text.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.",
@@ -34,8 +55,8 @@
     ]
   },
   {
-    "objectID": "src/examples/formatting.html#exercises",
-    "href": "src/examples/formatting.html#exercises",
+    "objectID": "src/qmd/formatting.html#exercises",
+    "href": "src/qmd/formatting.html#exercises",
     "title": "Appendix A — Formatting Samples",
     "section": "A.2 Exercises",
     "text": "A.2 Exercises\n\nExercise A.1 Unnamed exercise example.\n\n\n\n\n\n\nAnswer\n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nThe solution.\n\n\n\n\n\nExercise A.2 (Named exercise example) Exercise text.\n\n\n\n\n\n\nAnswer (Titled answer) \n\n\n\n\n\nThe answer.\n\n\n\n\n\n\n\n\n\nSolution (Titled solution)\n\n\n\n\n\nThe solution.\n\n\n\n\nCrossref to the exercises A.1 A.2.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
@@ -46,8 +67,8 @@
     ]
   },
   {
-    "objectID": "src/examples/formatting.html#footnotes",
-    "href": "src/examples/formatting.html#footnotes",
+    "objectID": "src/qmd/formatting.html#footnotes",
+    "href": "src/qmd/formatting.html#footnotes",
     "title": "Appendix A — Formatting Samples",
     "section": "",
     "text": "Footnotes look like this.↩︎",
@@ -58,8 +79,8 @@
     ]
   },
   {
-    "objectID": "src/examples/quadratic.html",
-    "href": "src/examples/quadratic.html",
+    "objectID": "src/qmd/quadratic.html",
+    "href": "src/qmd/quadratic.html",
     "title": "Appendix B — Quadratic Equations",
     "section": "",
     "text": "B.1 Quadratics\nThis is a sample page to show off what the formatting looks like with some real, if very simple, math.\nBesides lines, quadratics are the simplest polynomials. They are also the most complicated polynomials you could reasonably ask someone to solve by hand in general, since the solutions for cubics and quartics are absurd.1\nTypically, we solve for the roots of the quadratic; that is, the values of \\(x\\) for which the quadratic is equal to zero.",
@@ -70,8 +91,8 @@
     ]
   },
   {
-    "objectID": "src/examples/quadratic.html#quadratics",
-    "href": "src/examples/quadratic.html#quadratics",
+    "objectID": "src/qmd/quadratic.html#quadratics",
+    "href": "src/qmd/quadratic.html#quadratics",
     "title": "Appendix B — Quadratic Equations",
     "section": "",
     "text": "Definition B.1\n\n\n\nA quadratic is a polynomial of the form \\[ax^2+bx+c\\] for complex numbers \\(a,b,c\\).\n\n\n\n\n\n\n\n\n\nTheorem B.2: Quadratic formula\n\n\n\n\\(ax^2+bx+c=0\\) if and only if \\[x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\]\n\n\n\n\n\n\nProof\n\n\n\n\n\nDivide both sides by \\(a\\) to get \\[x^2+\\frac{b}{a}x+\\frac{c}{a}=0\\] Completing the square then yields \\[\\begin{aligned}\n\\left(x+\\frac{b}{2a}\\right)^2-\\frac{b^2}{4a^2}+\\frac{c}{a} & = 0 \\\\\n\\Rightarrow \\left(x+\\frac{b}{2a}\\right)^2 & = \\frac{b^2-4ac}{4a^2} \\\\\n\\Rightarrow x+\\frac{b}{2a} & = \\pm\\frac{\\sqrt{b^2-4ac}}{2a} \\\\\n\\Rightarrow x & = \\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\n\\end{aligned}\\]",
@@ -82,8 +103,8 @@
     ]
   },
   {
-    "objectID": "src/examples/quadratic.html#exercises",
-    "href": "src/examples/quadratic.html#exercises",
+    "objectID": "src/qmd/quadratic.html#exercises",
+    "href": "src/qmd/quadratic.html#exercises",
     "title": "Appendix B — Quadratic Equations",
     "section": "B.2 Exercises",
     "text": "B.2 Exercises\n\nExercise B.1 (Discriminant) Suppose \\(a,b,c\\) are all real numbers. Under what conditions is there at least one real number \\(x\\) such that \\(ax^2+bx+c=0\\)?\n\n\n\n\n\n\nAnswer\n\n\n\n\n\n\\(b^2-4ac\\geq0\\).\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\n\n\nIn order for \\(x\\) to be real, we must have that \\(\\sqrt{b^2-4ac}\\) is real from the quadratic formula. The square root of any negative number is imaginary, while the square root of any nonnegative number is real. Therefore we require that \\(b^2-4ac\\geq0\\).\nThe quantity \\(\\Delta=b^2-4ac\\) is called the discriminant: its value, and in particular its relation to zero, helps us discriminate between quadratics with different properties. This concept of a discriminant generalizes beyond quadratics; higher-degree and multivariate polynomials also have discriminants, as do certain differential equations.\n\n\n\n\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
@@ -94,8 +115,8 @@
     ]
   },
   {
-    "objectID": "src/examples/quadratic.html#footnotes",
-    "href": "src/examples/quadratic.html#footnotes",
+    "objectID": "src/qmd/quadratic.html#footnotes",
+    "href": "src/qmd/quadratic.html#footnotes",
     "title": "Appendix B — Quadratic Equations",
     "section": "",
     "text": "Polynomials with degree five or more are not exactly solvable in general thanks to the Abel-Ruffini theorem.↩︎",
@@ -106,14 +127,47 @@
     ]
   },
   {
-    "objectID": "references.html",
-    "href": "references.html",
+    "objectID": "src/qmd/references.html",
+    "href": "src/qmd/references.html",
     "title": "References",
     "section": "",
     "text": "This is just the default reference page that comes with the Quarto tutorial.\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
     "crumbs": [
       "Appendices",
       "References"
+    ]
+  },
+  {
+    "objectID": "src/qmd/changelog.html",
+    "href": "src/qmd/changelog.html",
+    "title": "Changelog",
+    "section": "",
+    "text": "What’s Next?\n0.2.0 and 0.3.0 will cover more advanced classical mechanics — in some combination the theory of oscillations, analytical mechanics, rigid body motion, and celestial mechanics. This (very) roughly corresponds to MIT’s 8.03 and 8.09, though some topics are cut and others added in.\nThe ultimate goal pre-1.0 is to cover the core of undergraduate physics, namely classical mechanics (including analytical mechanics), classical electrodynamics, special relativity, quantum mechanics, statistical mechanics, and thermodynamics, in roughly that order. I expect this to take about eight to ten minor versions or so, depending on how things get divided up.\nAfter that, it’s anyone’s guess. I have a general sense of what chapters I want to include (and some that I’m really excited for), but of course that is subject to change. In general, I plan on incrementing the minor version for every new part or batch of new parts; I wouldn’t expect a 2.x unless something major changes about the format of these notes.",
+    "crumbs": [
+      "Appendices",
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "src/qmd/changelog.html#recent-changelogs",
+    "href": "src/qmd/changelog.html#recent-changelogs",
+    "title": "Changelog",
+    "section": "Recent Changelogs",
+    "text": "Recent Changelogs\n\n0.1.0 (12-xx-2026)\n\nContent\n\nPreface and introduction content.\nFull introductory classical mechanics content.\nDraft math chapters for algebra/geometry and single-variable calculus. These may be changed to include substantially more content in the future.\n\n\n\nChanges\n\nNew changelog page, with a new callout for changelogs.\nA new hybrid Python and Asymptote workflow for diagrams.\nLight reorganization of files into the src directory.\n\n\n\nBugfixes\n\nCorrected some buggy behavior in clean_callout_tags.py that was overzealously clearing out links.",
+    "crumbs": [
+      "Appendices",
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "src/qmd/changelog.html#past-changelogs",
+    "href": "src/qmd/changelog.html#past-changelogs",
+    "title": "Changelog",
+    "section": "Past Changelogs",
+    "text": "Past Changelogs\n\n\n\n\n\n\nChangelog0.0.x\n\n\n\n\n\nv0.0.x is focused on initial setup of the book and filling out a proof of concept to confirm that it is ready for content to be migrated. The main omission is diagrams, which I’ll come up with a workflow for in 0.1.0.\n\n\n\n\n\n\nChangelog0.0.0 (11-28-2026)\n\n\n\n\n\n\nContent\n\nA placeholder main page and two placeholder appendix chapters to show off the formatting, to be deleted in 0.1.0.\n\n\n\nChanges\n\nInitial setup of Quarto, including the custom-callouts extension.\nA Pandoc filter clean_callout_tags.py to hack in some tags for the custom callouts.\nAn array of new callout environments — check _quarto.yml.\nBasic README and LICENSE information.\n\n\n\n\n\n\n\n\n\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "Appendices",
+      "Changelog"
     ]
   }
 ]

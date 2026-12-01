@@ -8,7 +8,7 @@ import yaml
 from pathlib import Path
 from panflute import *
 
-with open(Path(__file__).parent / "_quarto.yml", "r") as f:
+with open(Path(__file__).parent.parent / "_quarto.yml", "r") as f:
     CUSTOM_CALLOUTS = {
         f"callout-{c}" for c in yaml.safe_load(f)["custom-callout"]
     }  # needs to be kept updated manually!
@@ -53,9 +53,10 @@ def fix_callout(elem, doc):
         and len(set(elem.classes) & CUSTOM_CALLOUTS) == 1  # div is a custom callout
     ):
         callout_type = next(iter(set(elem.classes) & CUSTOM_CALLOUTS))
-        elem.content[0].content[1].content[0].content[0] = Str(
-            callout_class_to_header(callout_type)
-        )  # Replaces the Note tag with the actual callout name
+        if callout_type != "callout-changelog":
+            elem.content[0].content[1].content[0].content[0] = Str(
+                callout_class_to_header(callout_type)
+            )  # Replaces the Note tag with the actual callout name
 
         if (
             type(elem.content[-1].content[-1]) == Div
@@ -65,7 +66,7 @@ def fix_callout(elem, doc):
             elem.content[-1].content.append(Para(Str("")))
 
         return elem
-    elif type(elem) == Link:
+    elif type(elem) == Link and any(type(c) == Span for c in elem.content):
         elem.content = [c for c in elem.content if type(c) == Span]
 
 
